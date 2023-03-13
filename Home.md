@@ -115,3 +115,54 @@ Azure App Service
 ### Google Ad Mob in-app ads
 
 ### NuGet Packages
+
+##Game Algorithm:
+
+Start.
+
+Install the game in your android/IOS.
+
+A Lucas & Friends screen appears as soon as the game begins.
+
+When you first enter the game, menu of math kids appears and begin playing.
+
+When you click on the Subtracting puzzle button, game begins with puzzle tasks.
+
+When you click on the Subtracting fun button, game begins with fun tasks.
+
+When you click on the Subtracting quiz button, game begins with quiz tasks.
+
+When you click on the Subtracting Practice button, it will ask for the difficulty level (Beginner, Intermediate, Advanced).
+
+After selecting the difficulty level, you will be taken to the game screen.
+
+Use the hint if you were unable to answer the question.
+
+If you are successful in making subtracting tasks, a screen pops up with “GOOD JOB” message and also receive a stamps or stickers or toys.
+
+If you want to see the player's progress, go to the certificates.
+
+End.
+
+##Platforms:
+Android, iOS.
+
+##Features:
+
+##More information:
+•	Source code:  
+•	Author: 
+ 
+##Game Features:
+
+Generate questions, validate the answers, and proper reactions (animation, sounds, etc.) based on the answers.
+
+Collecting stamps, toys, and stickers.
+
+Teacher motivates and hints to understand different concepts.
+
+Child learning progression track (Certificate).
+
+Adjust questions based on difficulty level.
+
+Azure app service to save the game state.
