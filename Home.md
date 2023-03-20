@@ -153,16 +153,23 @@ Android, iOS.
 •	Source code:  
 •	Author: 
  
-##Game Features:
+##UML Diagram:
 
-Generate questions, validate the answers, and proper reactions (animation, sounds, etc.) based on the answers.
+The goal of graphically depicting a system along with its primary players, aircrafts or classes is to better comprehend, alter, maintain, or document information about the system
 
-Collecting stamps, toys, and stickers.
+##Platform:
+Android, iOS
 
-Teacher motivates and hints to understand different concepts.
+##Features:
 
-Child learning progression track (Certificate).
+##More information:
 
-Adjust questions based on difficulty level.
+##SRS
+The system requirements specification is a document that details the functional and non-functional requirements that must be met by a software system, as well as a complete description of what is expected of it
 
-Azure app service to save the game state.
+##Platform:
+Android, iOS
+
+##Features:
+
+##More information:
