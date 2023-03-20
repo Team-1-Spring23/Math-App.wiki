@@ -116,7 +116,7 @@ Azure App Service
 
 ### NuGet Packages
 
-##Game Algorithm:
+## Game Algorithm:
 
 Start.
 
@@ -144,32 +144,32 @@ If you want to see the player's progress, go to the certificates.
 
 End.
 
-##Platforms:
+## Platforms:
 Android, iOS.
 
-##Features:
+## Features:
 
-##More information:
+## More information:
 •	Source code:  
 •	Author: 
  
-##UML Diagram:
+## UML Diagram:
 
 The goal of graphically depicting a system along with its primary players, aircrafts or classes is to better comprehend, alter, maintain, or document information about the system
 
-##Platform:
+## Platform:
 Android, iOS
 
-##Features:
+## Features:
 
-##More information:
+## More information:
 
-##SRS
+## SRS
 The system requirements specification is a document that details the functional and non-functional requirements that must be met by a software system, as well as a complete description of what is expected of it
 
-##Platform:
+## Platform:
 Android, iOS
 
-##Features:
+## Features:
 
-##More information:
+## More information:
