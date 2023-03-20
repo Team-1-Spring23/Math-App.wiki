@@ -1,7 +1,7 @@
 Welcome to the Math-App wiki!
 
 # Math kids App
-## About this app:
+## About this app
 To help kids to understand better different math concepts, teachers have created special learning tips for Math Kids. Play the mixed math game to make sure that the kids are learning the concepts while still having fun. It adapts to each child's level.
 
 ## Platforms:
@@ -12,7 +12,7 @@ More information:
 Source code
 Author
 
-## Software used:
+## Software used
 
 ## Unity:
 Unity Technologies is the company it is today thanks to the creation of Unity, a licensed game engine used to create video games and other applications.
@@ -23,10 +23,10 @@ Android, iOS
 ## Features:
 More information
 
-## Source code
+## Source code:
 Author
 
-## Visual studio:
+## Visual studio
 The Visual Studio IDE can be used as your creative starting point for editing, debugging, building, and publishing an app
 
 ## Platforms:
@@ -36,7 +36,7 @@ Android, iOS
 
 ## More information:
 
-## Screens:
+## Screens
 
 ### Initial screen:
 S1
@@ -69,7 +69,7 @@ S7
 If the answer in puzzle, quiz, fun correct then it pops out the message "Good Job
 S8
 
-## Animated Transitions:
+## Animated Transitions
 
 ## Platforms:
 Android, iOS
@@ -78,7 +78,7 @@ Android, iOS
 
 ## More information:
 
-## Technical Requirements:
+## Technical Requirements
 
 ### Software engineering tools:
 Azure DevOps (Boards, pipeline, repos, test plan and aircrafts)
@@ -116,36 +116,36 @@ Azure App Service
 
 ### NuGet Packages
 
-## Game Algorithm:
+## Game Algorithm
 
-Start.
+Start
 
-Install the game in your android/IOS.
+Install the game in your android/IOS
 
-A Lucas & Friends screen appears as soon as the game begins.
+A Lucas & Friends screen appears as soon as the game begins
 
-When you first enter the game, menu of math kids appears and begin playing.
+When you first enter the game, menu of math kids appears and begin playing
 
-When you click on the Subtracting puzzle button, game begins with puzzle tasks.
+When you click on the Subtracting puzzle button, game begins with puzzle tasks
 
-When you click on the Subtracting fun button, game begins with fun tasks.
+When you click on the Subtracting fun button, game begins with fun tasks
 
-When you click on the Subtracting quiz button, game begins with quiz tasks.
+When you click on the Subtracting quiz button, game begins with quiz tasks
 
-When you click on the Subtracting Practice button, it will ask for the difficulty level (Beginner, Intermediate, Advanced).
+When you click on the Subtracting Practice button, it will ask for the difficulty level (Beginner, Intermediate, Advanced)
 
-After selecting the difficulty level, you will be taken to the game screen.
+After selecting the difficulty level, you will be taken to the game screen
 
-Use the hint if you were unable to answer the question.
+Use the hint if you were unable to answer the question
 
-If you are successful in making subtracting tasks, a screen pops up with “GOOD JOB” message and also receive a stamps or stickers or toys.
+If you are successful in making subtracting tasks, a screen pops up with “GOOD JOB” message and also receive a stamps or stickers or toys
 
-If you want to see the player's progress, go to the certificates.
+If you want to see the player's progress, go to the certificates
 
-End.
+End
 
 ## Platforms:
-Android, iOS.
+Android, iOS
 
 ## Features:
 
