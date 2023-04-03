@@ -173,3 +173,16 @@ Android, iOS
 ## Features:
 
 ## More information:
+
+## Game features:
+Generate questions, validate the answers, and proper reactions (animation, sounds, etc.) based on the answers
+
+Collecting stamps, toys, and stickers
+
+Teacher motivates and hints to understand different concepts
+Child learning progression track (Certificate)
+
+Adjust questions based on difficulty level
+
+Azure app service to save the game state
+
