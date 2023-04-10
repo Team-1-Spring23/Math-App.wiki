@@ -41,7 +41,8 @@ Android, iOS
 ### Initial screen:
 Loading Screen
 
-(![Loading Screen.png](/.attachments/Loading%20Screen-530e397e-4511-4db2-8fbd-7919a2a219db.png))
+![Loading screen](![Loading Screen.png(/.attachments/Loading%20Screen-530e397e-4511-4db2-8fbd-7919a2a219db.png))
+
 ### Second screen:
 L
 S2
