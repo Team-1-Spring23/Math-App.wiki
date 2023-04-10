@@ -39,10 +39,11 @@ Android, iOS
 ## Screens
 
 ### Initial screen:
-S1
+Loading Screen
 
+(![Loading Screen.png](/.attachments/Loading%20Screen-530e397e-4511-4db2-8fbd-7919a2a219db.png))
 ### Second screen:
-Lucas & Friends
+L
 S2
 
 ### Third screen:
