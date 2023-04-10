@@ -41,30 +41,39 @@ Android, iOS
 ### Initial screen:
 Loading Screen
 
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Loading%20Screen.png" alt="Loading Screen" width="1024"/>
+
 
 ### Second screen:
-L
-S2
+Home screen
+
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Home%20screen.png" alt="Home Screen" width="1024"/>
+
 
 ### Third screen:
 Click on the Addition Puzzle button. Then it moves to the screen where you can play the game
-S3
+
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Addition%20Puzzle.png" alt="Addition puzzle Screen" width="1024"/>
 
 ### Fourth Screen:
 Click on Addition Quiz button. Then it moves to the screen where you can play the game
-S4
+
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Addition%20Quiz.png" alt="Addition puzzle Screen" width="1024"/>
 
 ### Fifth screen:
 Click on Addition Practice button which it pops out the difficulty levels the player can choose. Then it moves to the screen where you can play the game
-S5
+
+Not yet received.
 
 ### Sixth screen:
 Click on Addition fun button. Then it moves to the screen where you can play the game
-S6
+
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Adding%20Fun.png" alt="Addition puzzle Screen" width="1024"/>
 
 ### Eighth screen:
-If the answer in puzzle, quiz, fun correct then it pops out the message "Good Job
-S8
+If the answer in puzzle, quiz, practice fun corrects then it pops out the message "Good Job"
+
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Congratulation1.png" alt="Addition puzzle Screen" width="1024"/>
 
 ## Animated Transitions
 
@@ -117,27 +126,27 @@ Azure App Service
 
 Start
 
-Install the game in your android/IOS
+Install the game in your android/IOS.
 
-A Lucas & Friends screen appears as soon as the game begins
+A Lucas & Friends screen appears as soon as the game begins.
 
-When you first enter the game, menu of math kids appears and begin playing
+When you first enter the game, menu of math kids appears and begin playing.
 
-When you click on the Subtracting puzzle button, game begins with puzzle tasks
+When you click on the Subtracting puzzle button, game begins with puzzle tasks.
 
-When you click on the Subtracting fun button, game begins with fun tasks
+When you click on the Subtracting fun button, game begins with fun tasks.
 
-When you click on the Subtracting quiz button, game begins with quiz tasks
+When you click on the Subtracting quiz button, game begins with quiz tasks.
 
 When you click on the Subtracting Practice button, it will ask for the difficulty level (Beginner, Intermediate, Advanced)
 
-After selecting the difficulty level, you will be taken to the game screen
+After selecting the difficulty level, you will be taken to the game screen.
 
-Use the hint if you were unable to answer the question
+Use the hint if you were unable to answer the question.
 
 If you are successful in making subtracting tasks, a screen pops up with “GOOD JOB” message and also receive a stamps or stickers or toys
 
-If you want to see the player's progress, go to the certificates
+If you want to see the player's progress, go to the certificates.
 
 End
 
@@ -152,7 +161,7 @@ Android, iOS
  
 ## UML Diagram:
 
-The goal of graphically depicting a system along with its primary players, aircrafts or classes is to better comprehend, alter, maintain, or document information about the system
+The goal of graphically depicting a system along with its primary players, aircrafts or classes is to better comprehend, alter, maintain, or document information about the system.
 
 ## Platform:
 Android, iOS
@@ -162,7 +171,7 @@ Android, iOS
 ## More information:
 
 ## SRS
-The system requirements specification is a document that details the functional and non-functional requirements that must be met by a software system, as well as a complete description of what is expected of it
+The system requirements specification is a document that details the functional and non-functional requirements that must be met by a software system, as well as a complete description of what is expected of it.
 
 ## Platform:
 Android, iOS
@@ -172,14 +181,14 @@ Android, iOS
 ## More information:
 
 ## Game features:
-Generate questions, validate the answers, and proper reactions (animation, sounds, etc.) based on the answers
+Generate questions, validate the answers, and proper reactions (animation, sounds, etc.) based on the answers.
 
 Collecting stamps, toys, and stickers
 
-Teacher motivates and hints to understand different concepts
+Teacher motivates and hints to understand different concepts.
 Child learning progression track (Certificate)
 
-Adjust questions based on difficulty level
+Adjust questions based on difficulty level.
 
-Azure app service to save the game state
+Azure app service to save the game state.
 
