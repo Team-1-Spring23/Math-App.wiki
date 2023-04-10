@@ -41,7 +41,6 @@ Android, iOS
 ### Initial screen:
 Loading Screen
 
-![Loading screen](![Loading Screen.png(/.attachments/Loading%20Screen-530e397e-4511-4db2-8fbd-7919a2a219db.png))
 
 ### Second screen:
 L
@@ -52,20 +51,16 @@ Click on the Addition Puzzle button. Then it moves to the screen where you can p
 S3
 
 ### Fourth Screen:
-Click on Addition fun button. Then it moves to the screen where you can play the game
+Click on Addition Quiz button. Then it moves to the screen where you can play the game
 S4
 
 ### Fifth screen:
-Click on Addition Quiz button. Then it moves to the screen where you can play the game
+Click on Addition Practice button which it pops out the difficulty levels the player can choose. Then it moves to the screen where you can play the game
 S5
 
 ### Sixth screen:
-Click on Addition Practice button which it pops out the difficulty levels the player can choose. Then it moves to the screen where you can play the game
+Click on Addition fun button. Then it moves to the screen where you can play the game
 S6
-
-### Seventh screen:
-This is the main screen where you can play the game.
-S7
 
 ### Eighth screen:
 If the answer in puzzle, quiz, fun correct then it pops out the message "Good Job
