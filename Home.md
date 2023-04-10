@@ -41,24 +41,24 @@ Android, iOS
 ### Initial screen:
 Loading Screen
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Loading%20Screen.png" alt="Loading Screen" width="1024"/>
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Loading%20Screen.png" alt="Loading Screen" width="1024"/>
 
 
 ### Second screen:
 Home screen
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Home%20screen.png" alt="Home Screen" width="1024"/>
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Home%20screen.png" alt="Home Screen" width="1024"/>
 
 
 ### Third screen:
 Click on the Addition Puzzle button. Then it moves to the screen where you can play the game
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Addition%20Puzzle.png" alt="Addition puzzle Screen" width="1024"/>
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Addition%20Puzzle.png" alt="Addition puzzle Screen" width="1024"/>
 
 ### Fourth Screen:
 Click on Addition Quiz button. Then it moves to the screen where you can play the game
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Addition%20Quiz.png" alt="Addition puzzle Screen" width="1024"/>
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Addition%20Quiz.png" alt="Addition puzzle Screen" width="1024"/>
 
 ### Fifth screen:
 Click on Addition Practice button which it pops out the difficulty levels the player can choose. Then it moves to the screen where you can play the game
@@ -68,12 +68,12 @@ Not yet received.
 ### Sixth screen:
 Click on Addition fun button. Then it moves to the screen where you can play the game
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Adding%20Fun.png" alt="Addition puzzle Screen" width="1024"/>
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Adding%20Fun.png" alt="Addition puzzle Screen" width="1024"/>
 
 ### Eighth screen:
 If the answer in puzzle, quiz, practice fun corrects then it pops out the message "Good Job"
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Kamma4777-patch-1/Congratulation1.png" alt="Addition puzzle Screen" width="1024"/>
+<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Congratulation1.png" alt="Addition puzzle Screen" width="1024"/>
 
 ## Animated Transitions
 
