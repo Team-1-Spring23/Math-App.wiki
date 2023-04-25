@@ -8,9 +8,21 @@ To help kids to understand better different math concepts, teachers have created
 Android, iOS.
 
 ## Features:
-More information:
-Source code
-Author
+Generate questions, validate the answers, and proper reactions (animation, sounds, etc..,) based on the answers
+
+Collecting stamps, toys and stickers
+
+Teacher motivates and hints to understand different concepts
+
+Child learning progression track (certificate)
+
+Adjust questions based on difficulty level
+
+Azure app service to save the game state
+
+## More information
+## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main 
+## Author: Ricardo G
 
 ## Software used
 
@@ -21,10 +33,15 @@ Unity Technologies is the company it is today thanks to the creation of Unity, a
 Android, iOS
 
 ## Features:
-More information
 
-## Source code:
-Author
+Cross-platform build support
+Large asset store
+Rendering pipeline options
+
+## More information
+
+## Source code: 
+## Author: Ricardo G
 
 ## Visual studio
 The Visual Studio IDE can be used as your creative starting point for editing, debugging, building, and publishing an app
@@ -34,7 +51,21 @@ Android, iOS
 
 ## Features:
 
-## More information:
+Develop
+
+Debug
+
+Test
+
+Collaborate
+
+Extend
+
+## More information
+
+## Source code: 
+
+## Author: Ricardo G
 
 ## Screens
 
@@ -75,14 +106,31 @@ If the answer in puzzle, quiz, practice fun corrects then it pops out the messag
 
 <img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Congratulation1.png" alt="Addition puzzle Screen" width="1024"/>
 
+## Platforms:
+Android, iOS
+
+## Features:
+Screens
+Shapes
+Animations
+
+## More information:
+## Source code: https://github.com/Team-1-Spring23/Math-App/tree/Wiki-screenshot-images 
+## Author: Ricardo G
+
 ## Animated Transitions
 
 ## Platforms:
 Android, iOS
 
 ## Features:
+Shapes
 
-## More information:
+Animations
+
+## More information
+## Source code: 
+## Author: Moumitha B
 
 ## Technical Requirements
 
@@ -153,11 +201,22 @@ End
 ## Platforms:
 Android, iOS
 
-## Features:
+## Features
+A fun and educational app for learning mathematics
 
-## More information:
-•	Source code:  
-•	Author: 
+Full featured experience with tons of content
+
+Learn Addition
+
+Earn fun rewards for completing challenges
+
+Challenge the difficulty for your older children
+
+Localized audio
+
+## More information
+•	Source code:  https://github.com/Team-1-Spring23/Math-App/tree/main  
+•	Author: Ricardo G
  
 ## UML Diagram:
 
@@ -166,9 +225,17 @@ The goal of graphically depicting a system along with its primary players, aircr
 ## Platform:
 Android, iOS
 
-## Features:
+## Features
 
-## More information:
+Interrelated to object-oriented analysis and design
+
+Visualize the workflow
+
+Pictorial language
+
+## More information
+## Source: 
+## Author: Lakshmi Pavan Sai Ram Charan K
 
 ## SRS
 The system requirements specification is a document that details the functional and non-functional requirements that must be met by a software system, as well as a complete description of what is expected of it.
@@ -177,18 +244,12 @@ The system requirements specification is a document that details the functional 
 Android, iOS
 
 ## Features:
+Interactive game play that keeps kids engaged and motivated while learning math concepts
 
-## More information:
+Multiple levels of difficulty to cater to different skill levels and ages
 
-## Game features:
-Generate questions, validate the answers, and proper reactions (animation, sounds, etc.) based on the answers.
+User profiles and tracking of progress and achievements
 
-Collecting stamps, toys, and stickers
-
-Teacher motivates and hints to understand different concepts.
-Child learning progression track (Certificate)
-
-Adjust questions based on difficulty level.
-
-Azure app service to save the game state.
-
+## More information
+## Source:
+## Author: Jashwanthi J
