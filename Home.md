@@ -8,17 +8,17 @@ To help kids to understand better different math concepts, teachers have created
 Android, iOS.
 
 ## Features:
-Generate questions, validate the answers, and proper reactions (animation, sounds, etc..,) based on the answers
+Generate questions, validate the answers, and proper reactions (animation, sounds, etc..,) based on the answers.
 
 Collecting stamps, toys and stickers
 
-Teacher motivates and hints to understand different concepts
+Teacher motivates and hints to understand different concepts.
 
 Child learning progression track (certificate)
 
-Adjust questions based on difficulty level
+Adjust questions based on difficulty level.
 
-Azure app service to save the game state
+Azure app service to save the game state.
 
 ## More information
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main 
@@ -34,17 +34,17 @@ Android, iOS
 
 ## Features:
 
-Cross-platform build support
+Cross-platform build support.
 Large asset store
 Rendering pipeline options
 
 ## More information
 
-## Source code: 
+## Source code: https://unity.com/download
 ## Author: Ricardo G
 
 ## Visual studio
-The Visual Studio IDE can be used as your creative starting point for editing, debugging, building, and publishing an app
+The Visual Studio IDE can be used as your creative starting point for editing, debugging, building, and publishing an app.
 
 ## Platforms:
 Android, iOS
@@ -63,47 +63,65 @@ Extend
 
 ## More information
 
-## Source code: 
+## Source code: https://visualstudio.microsoft.com/downloads/
 
 ## Author: Ricardo G
 
 ## Screens
 
-### Initial screen:
+### Screen 1:
 Loading Screen
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Loading%20Screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Loading%20Screen.png)
 
-### Second screen:
+### Screen 2:
 Home screen
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Home%20screen.png" alt="Home Screen" width="1024"/>
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Home%20screen.png)
+
+### Screen 3:
+Click on the Adding Puzzle button. Then it moves to the screen where you can play the game
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20Puzzle%20screen.png)
+
+### Screen 4:
+Click on Adding quiz Quiz button. Then it moves to the screen where you can play the game
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20Quiz%20screen.png)
+
+### Screen 5:
+Click on Addition Practice button which it pops out the difficulty levels the player can choose. 
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20practice%20level%20screen.png)
+
+### Screen 6:
+
+If you click on beginner level, then it moves to the screen where a beginner kid can play the game.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adittion%20practice%20beginner.png)
+
+### Screen 7:
+
+If you click on intermediate level, then it moves to the screen where a intermediate kid can play the game.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20practice%20intermediate.png)
+
+### Screen 8:
+
+If you click on advanced level, then it moves to the screen where an advanced level kid can play the game.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20practice%20advance%20level.png)
 
 
-### Third screen:
-Click on the Addition Puzzle button. Then it moves to the screen where you can play the game
+### Screen 9:
+Click on Adding fun button. Then it moves to the screen where you can play the game
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Addition%20Puzzle.png" alt="Addition puzzle Screen" width="1024"/>
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20Fun%20screen.png)
 
-### Fourth Screen:
-Click on Addition Quiz button. Then it moves to the screen where you can play the game
+### Screen 10:
+If the answer in puzzle, quiz, practice fun corrects in two successive operations then it pops out the message Congratulations.
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Addition%20Quiz.png" alt="Addition puzzle Screen" width="1024"/>
-
-### Fifth screen:
-Click on Addition Practice button which it pops out the difficulty levels the player can choose. Then it moves to the screen where you can play the game
-
-Not yet received.
-
-### Sixth screen:
-Click on Addition fun button. Then it moves to the screen where you can play the game
-
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Adding%20Fun.png" alt="Addition puzzle Screen" width="1024"/>
-
-### Eighth screen:
-If the answer in puzzle, quiz, practice fun corrects then it pops out the message "Good Job"
-
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Congratulation1.png" alt="Addition puzzle Screen" width="1024"/>
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Congratulations%20screen.png)
 
 ## Platforms:
 Android, iOS
@@ -118,6 +136,28 @@ Animations
 ## Author: Ricardo G
 
 ## Animated Transitions
+It represents the animations in Math kids App.
+
+Loading screen of the application and the transmission of the screen comes under animation.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Loading%20Screen.png)
+
+The buttons which are appearing in each screen of the game comes under animation.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Addition%20Puzzle%20screen.png)
+
+The objects on the operation board and the cat in box are comes under animation.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Adding%20Fun%20screen.png)
+
+A character will be popping out and appropriate expression is given according to the selected answers.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Correct%20answer%20animation.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Wrong%20answer%20Animations.png)
+
+The congratulations window after two successive operations developed by animator.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Congratulations%20screen.png)
 
 ## Platforms:
 Android, iOS
@@ -128,8 +168,8 @@ Shapes
 Animations
 
 ## More information
-## Source code: 
-## Author: Moumitha B
+## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main/Animation%20screens
+## Author: Ricardo G
 
 ## Technical Requirements
 
@@ -191,7 +231,7 @@ After selecting the difficulty level, you will be taken to the game screen.
 
 Use the hint if you were unable to answer the question.
 
-If you are successful in making subtracting tasks, a screen pops up with “GOOD JOB” message and also receive a stamps or stickers or toys
+If you are successful in making subtracting tasks, a screen pops up with “Congratulations” message and also receive a stamps or stickers or toys.
 
 If you want to see the player's progress, go to the certificates.
 
@@ -207,15 +247,15 @@ Full featured experience with tons of content
 
 Learn Addition
 
-Earn fun rewards for completing challenges
+Earn fun rewards for completing challenges.
 
-Challenge the difficulty for your older children
+Challenge the difficulty for your older children.
 
 Localized audio
 
 ## More information
-•	Source code:  https://github.com/Team-1-Spring23/Math-App/tree/main  
-•	Author: Ricardo G
+## Source code:  https://github.com/Team-1-Spring23/Math-App/tree/main  
+## Author: Ricardo G
  
 ## UML Diagram:
 
@@ -226,9 +266,9 @@ Android, iOS
 
 ## Features
 
-Interrelated to object-oriented analysis and design
+Interrelated to object-oriented analysis and design.
 
-Visualize the workflow
+Visualize the workflow.
 
 Pictorial language
 
@@ -243,12 +283,12 @@ The system requirements specification is a document that details the functional 
 Android, iOS
 
 ## Features:
-Interactive game play that keeps kids engaged and motivated while learning math concepts
+Interactive game play that keeps kids engaged and motivated while learning math concepts.
 
-Multiple levels of difficulty to cater to different skill levels and ages
+Multiple levels of difficulty to cater to different skill levels and ages.
 
-User profiles and tracking of progress and achievements
+User profiles and tracking of progress and achievements.
 
 ## More information
-## Source:
+## Source: https://github.com/Team-1-Spring23/Math-App/blob/main/SRS%20Team1.docx
 ## Author: Jashwanthi J
