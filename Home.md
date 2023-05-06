@@ -72,8 +72,7 @@ Extend
 ### Initial screen:
 Loading Screen
 
-<img src="https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Loading%20Screen.png" alt="Loading Screen" width="1024"/>
-
+![](https://github.com/Team-1-Spring23/Math-App/blob/Wiki-screenshot-images/Loading%20Screen.png)
 
 ### Second screen:
 Home screen
