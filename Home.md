@@ -159,6 +159,10 @@ The congratulations window after two successive operations developed by animator
 
 ![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Congratulations%20screen.png)
 
+You can see the work of animation screens in the below video.
+
+[Animation work flow.webm](https://user-images.githubusercontent.com/124315606/236789431-bb266bf0-ac9c-49d7-b625-507595c98815.webm)
+
 ## Platforms:
 Android, iOS
 
