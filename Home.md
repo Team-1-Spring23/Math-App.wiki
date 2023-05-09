@@ -22,7 +22,7 @@ Azure app service to save the game state.
 
 ## More information
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main 
-## Author: Spring 2023 SE-team1
+## Author: CSUSB spring 2023 SE-team1
 
 ## Software used
 
@@ -67,7 +67,7 @@ Extend
 
 ## Author: Visual studio
 
-## Screens
+## Math kid app screens
 
 ### Screen 1:
 Loading Screen
@@ -133,7 +133,7 @@ Animations
 
 ## More information:
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main/Wiki_images
-## Author: Spring 2023 SE-team1
+## Author: CSUSB spring 2023 SE-team1
 
 ## Animated Transitions
 It represents the animations in Math kids App.
@@ -173,7 +173,7 @@ Animations
 
 ## More information
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main/Animation%20screens
-## Author: Spring 2023 SE-team1
+## Author: CSUSB spring 2023 SE-team1
 
 ## Technical Requirements
 
@@ -217,25 +217,23 @@ Azure App Service
 
 Start
 
-Install the game in your android/IOS.
+Install the game in your android.
 
-A Lucas & Friends screen appears as soon as the game begins.
+A math kid app screen appears as soon as the game begins.
 
 When you first enter the game, menu of math kids appears and begin playing.
 
-When you click on the Subtracting puzzle button, game begins with puzzle tasks.
+When you click on the Adding puzzle button, game begins with puzzle tasks.
 
-When you click on the Subtracting fun button, game begins with fun tasks.
-
-When you click on the Subtracting quiz button, game begins with quiz tasks.
+When you click on the Adding quiz button, game begins with fun tasks.
 
 When you click on the Subtracting Practice button, it will ask for the difficulty level (Beginner, Intermediate, Advanced)
 
 After selecting the difficulty level, you will be taken to the game screen.
 
-Use the hint if you were unable to answer the question.
+When you click on the Adding quiz button, game begins with quiz tasks.
 
-If you are successful in making subtracting tasks, a screen pops up with “Congratulations” message and also receive a stamps or stickers or toys.
+If you are successful in making addition tasks, a screen pops up with “Congratulations” message and also receive a stamps or stickers or toys.
 
 If you want to see the player's progress, go to the certificates.
 
@@ -259,7 +257,7 @@ Localized audio
 
 ## More information
 ## Source code:  https://github.com/Team-1-Spring23/Math-App/tree/main  
-## Author: Spring 2023 SE-team1
+## Author: CSUSB spring 2023 SE-team1
  
 ## UML Diagram:
 
