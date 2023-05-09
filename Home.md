@@ -5,7 +5,7 @@ Welcome to the Math-App wiki!
 To help kids to understand better different math concepts, teachers have created special learning tips for Math Kids. Play the mixed math game to make sure that the kids are learning the concepts while still having fun. It adapts to each child's level.
 
 ## Platforms:
-Android, iOS.
+Android
 
 ## Features:
 Generate questions, validate the answers, and proper reactions (animation, sounds, etc..,) based on the answers.
@@ -22,7 +22,7 @@ Azure app service to save the game state.
 
 ## More information
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main 
-## Author: Ricardo G
+## Author: Spring 2023 SE-team1
 
 ## Software used
 
@@ -30,7 +30,7 @@ Azure app service to save the game state.
 Unity Technologies is the company it is today thanks to the creation of Unity, a licensed game engine used to create video games and other applications.
 
 ## Platforms:
-Android, iOS
+Windows, Mac iOS
 
 ## Features:
 
@@ -41,13 +41,13 @@ Rendering pipeline options
 ## More information
 
 ## Source code: https://unity.com/download
-## Author: Ricardo G
+## Author: Unity
 
 ## Visual studio
 The Visual Studio IDE can be used as your creative starting point for editing, debugging, building, and publishing an app.
 
 ## Platforms:
-Android, iOS
+Windows, Mac iOS
 
 ## Features:
 
@@ -65,14 +65,14 @@ Extend
 
 ## Source code: https://visualstudio.microsoft.com/downloads/
 
-## Author: Ricardo G
+## Author: Visual studio
 
 ## Screens
 
 ### Screen 1:
 Loading Screen
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Loading%20Screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Loading%20Screen%202.png)
 
 ### Screen 2:
 Home screen
@@ -124,7 +124,7 @@ If the answer in puzzle, quiz, practice fun corrects in two successive operation
 ![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Congratulations%20screen.png)
 
 ## Platforms:
-Android, iOS
+Android
 
 ## Features:
 Screens
@@ -133,14 +133,14 @@ Animations
 
 ## More information:
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/Wiki-screenshot-images 
-## Author: Ricardo G
+## Author: Spring 2023 SE-team1
 
 ## Animated Transitions
 It represents the animations in Math kids App.
 
 Loading screen of the application and the transmission of the screen comes under animation.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Loading%20Screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Loading%20Screen%202.png)
 
 The buttons which are appearing in each screen of the game comes under animation.
 
@@ -164,7 +164,7 @@ You can see the work of animation screens in the below video.
 [Animation work flow.webm](https://user-images.githubusercontent.com/124315606/236789431-bb266bf0-ac9c-49d7-b625-507595c98815.webm)
 
 ## Platforms:
-Android, iOS
+Android
 
 ## Features:
 Shapes
@@ -173,7 +173,7 @@ Animations
 
 ## More information
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main/Animation%20screens
-## Author: Ricardo G
+## Author: Spring 2023 SE-team1
 
 ## Technical Requirements
 
@@ -242,7 +242,7 @@ If you want to see the player's progress, go to the certificates.
 End
 
 ## Platforms:
-Android, iOS
+Android
 
 ## Features
 A fun and educational app for learning mathematics
@@ -259,14 +259,14 @@ Localized audio
 
 ## More information
 ## Source code:  https://github.com/Team-1-Spring23/Math-App/tree/main  
-## Author: Ricardo G
+## Author: Spring 2023 SE-team1
  
 ## UML Diagram:
 
 The goal of graphically depicting a system along with its primary players, aircrafts or classes is to better comprehend, alter, maintain, or document information about the system.
 
 ## Platform:
-Android, iOS
+Android
 
 ## Features
 
@@ -284,7 +284,7 @@ Pictorial language
 The system requirements specification is a document that details the functional and non-functional requirements that must be met by a software system, as well as a complete description of what is expected of it.
 
 ## Platform:
-Android, iOS
+Android
 
 ## Features:
 Interactive game play that keeps kids engaged and motivated while learning math concepts.
