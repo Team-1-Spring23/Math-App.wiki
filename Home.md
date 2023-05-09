@@ -132,7 +132,7 @@ Shapes
 Animations
 
 ## More information:
-## Source code: https://github.com/Team-1-Spring23/Math-App/tree/Wiki-screenshot-images 
+## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main/Wiki_images
 ## Author: Spring 2023 SE-team1
 
 ## Animated Transitions
