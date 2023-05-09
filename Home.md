@@ -225,13 +225,13 @@ When you first enter the game, menu of math kids appears and begin playing.
 
 When you click on the Adding puzzle button, game begins with puzzle tasks.
 
-When you click on the Adding quiz button, game begins with fun tasks.
+When you click on the Adding quiz button, game begins with quiz tasks.
 
 When you click on the Subtracting Practice button, it will ask for the difficulty level (Beginner, Intermediate, Advanced)
 
 After selecting the difficulty level, you will be taken to the game screen.
 
-When you click on the Adding quiz button, game begins with quiz tasks.
+When you click on the Adding fun button, game begins with fun tasks.
 
 If you are successful in making addition tasks, a screen pops up with “Congratulations” message and also receive a stamps or stickers or toys.
 
