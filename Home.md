@@ -72,7 +72,7 @@ Extend
 ### Screen 1:
 Loading Screen
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Loading%20Screen%202.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Loading%20Screen.png)
 
 ### Screen 2:
 Home screen
@@ -82,46 +82,102 @@ Home screen
 ### Screen 3:
 Click on the Adding Puzzle button. Then it moves to the screen where you can play the game
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20Puzzle%20screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20puzzle.png)
 
 ### Screen 4:
-Click on Adding quiz Quiz button. Then it moves to the screen where you can play the game
+If you place the values in correct place, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20puzzle%20corrects.png)
+
+### Screen 5:
+If you place the values in incorrect place, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20puzzle%20wrong.png)
+
+### Screen 6:
+If you click on Adding quiz button in home screen. Then it moves to the screen where you can play the game
 
 ![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20Quiz%20screen.png)
 
-### Screen 5:
-Click on Addition Practice button which it pops out the difficulty levels the player can choose. 
+### Screen 7:
+If you give the correct answer for the given addition operation, then the character will give reaction as below.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20practice%20level%20screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20quiz%20correct.png)
 
-### Screen 6:
+### Screen 8:
+If you give the wrong answer for the given addition operation, then the character will give reaction as below. 
+
+### Screen 9:
+If you click on Addition Practice button in home screen, it moves you in to the screen where a player can choose difficulty levels.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addittion%20practie%20levels%20screen.png)
+
+### Screen 10:
 
 If you click on beginner level, then it moves to the screen where a beginner kid can play the game.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adittion%20practice%20beginner.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20beginner%20level.png)
 
-### Screen 7:
+### Screen 11:
+If you place the correct answers for operation exists in the game board, then the character will give reaction as below.
 
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20beginner%20level%20correct.png)
+
+### Screen 12:
+If you place the wrong answers for operation exists in the game board, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20beginner%20wrong.png)
+
+### Screen 13:
 If you click on intermediate level, then it moves to the screen where a intermediate kid can play the game.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20practice%20intermediate.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20intermediate%20level.png)
 
-### Screen 8:
+### Screen 14:
+If you place the correct answers for operation exists in the game board, then the character will give reaction as below.
 
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20intermediate%20correct.png)
+
+### Screen 15:
+If you place the wrong answers for operation exists in the game board, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20intermediate%20wrong.png)
+
+### Screen 16:
 If you click on advanced level, then it moves to the screen where an advanced level kid can play the game.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Addition%20practice%20advance%20level.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20advanced%20level.png)
+
+### Screen 17:
+If you place the correct answers for operation exists in the game board, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20advanced%20level%20correct.png)
+
+### Screen 18:
+If you place the wrong answers for operation exists in the game board, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20practice%20advanced%20level%20wrong.png)
 
 
-### Screen 9:
-Click on Adding fun button. Then it moves to the screen where you can play the game
+### Screen 19:
+If you click on Adding fun button in home screen, Then it moves to the screen where you can play the game.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20Fun%20screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20fun.png)
 
-### Screen 10:
-If the answer in puzzle, quiz, practice fun corrects in two successive operations then it pops out the message Congratulations.
+### Screen 20:
+If you give the correct answer based on objects or operation, then the character will give reaction as below.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Congratulations%20screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20fun%20correct.png)
+
+### Screen 21:
+If you give the wrong answer based on objects or operation, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20fun%20wrong.png)
+
+### Screen 22:
+If the answer in puzzle, quiz, practice and fun corrects for two successive operations then it pops out the message Congratulations.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Congragulation%20screen.png)
 
 ## Platforms:
 Android
