@@ -105,7 +105,9 @@ If you give the correct answer for the given addition operation, then the charac
 ![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20quiz%20correct.png)
 
 ### Screen 8:
-If you give the wrong answer for the given addition operation, then the character will give reaction as below. 
+If you give the wrong answer for the given addition operation, then the character will give reaction as below.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Adding%20quiz%20wrong.png)
 
 ### Screen 9:
 If you click on Addition Practice button in home screen, it moves you in to the screen where a player can choose difficulty levels.
