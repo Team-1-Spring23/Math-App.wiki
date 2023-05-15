@@ -238,6 +238,24 @@ Animations
 ## Source code: https://github.com/Team-1-Spring23/Math-App/tree/main/Animation%20screens
 ## Author: CSUSB spring 2023 SE-team1
 
+## Game store
+The app is available in amazon app store to find it simply search for our app in the Amazon App Store, click "Install," and start enjoying all the amazing features we have to offer. Join our growing community of users and experience the seamless and intuitive interface that our app provides. Stay connected, organized, and entertained with ease. Don't miss out on this opportunity—get our app from the App Store now!
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Amazon%20app%20store.png)
+
+## Platforms:
+Android
+
+## Features:
+Math curriculum alignment
+Game categories
+Screenshots and videos
+
+## More information:
+## Source code: https://www.amazon.com/California-State-University-Math-kid/dp/B0C45XT1NL/ref=sr_1_2?crid=O5PWE1E4GD55&keywords=math+kid+app&qid=1684184941&sprefix=math+kids+app%2Caps%2C152&sr=8-2x
+
+## Author: CSUSB spring 2023 SE-team 1
+
 ## Technical Requirements
 
 ### Software engineering tools:
