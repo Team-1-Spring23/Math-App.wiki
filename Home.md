@@ -194,26 +194,31 @@ Animations
 ## Animated Transitions
 It represents the animations in Math kids App.
 
-Loading screen of the application and the transmission of the screen comes under animation.
+Loading screen motion comes under the animation.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Wiki_images/Loading%20Screen%202.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Loading%20Screen.png)
 
-The buttons which are appearing in each screen of the game comes under animation.
+The buttons which are appearing in each and every screen and cat image in home screen of the game comes under animation.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Addition%20Puzzle%20screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Home%20screen.png)
 
-The objects on the operation board and the cat in box are comes under animation.
+The objects on the operation board and are comes under animation.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Adding%20Fun%20screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Adding%20fun.png)
 
 A character will be popping out and appropriate expression is given according to the selected answers.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Correct%20answer%20animation.png)
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Wrong%20answer%20Animations.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Adding%20quiz%20correct.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Adding%20quiz%20wrong.png)
 
 The congratulations window after two successive operations developed by animator.
 
-![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Congratulations%20screen.png)
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Congragulation%20screen.png)
+
+The leaf transition between the screens is developed by animators.
+
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Transisson%20leafs1.png) 
+![](https://github.com/Team-1-Spring23/Math-App/blob/main/Animation%20screens/Transisson%20leafs.png)
 
 You can see the work of animation screens in the below video.
 
